@@ -1,0 +1,974 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============ SEO META TAGS ============ -->
+  <title>Prasad Joshi | AI Engineer &amp; Generative AI Developer</title>
+  <meta name="description" content="Portfolio of Prasad Joshi — AI & ML Engineer specializing in Generative AI, RAG pipelines, Deep Learning and Data Analytics. Explore projects, experience and skills.">
+  <meta name="keywords" content="Prasad Joshi, AI Engineer, Machine Learning Engineer, Generative AI Developer, Data Scientist, RAG, LangChain, Python Developer, Pune">
+  <meta name="author" content="Prasad Joshi">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://prasadjoshi.dev/">
+
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prasad Joshi | AI Engineer & Generative AI Developer">
+  <meta property="og:description" content="AI & ML Engineer specializing in Generative AI, RAG pipelines, Deep Learning and Data Analytics.">
+  <meta property="og:image" content="assets/images/profile-placeholder.jpg">
+  <meta property="og:url" content="https://prasadjoshi.dev/">
+  <meta property="og:site_name" content="Prasad Joshi Portfolio">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prasad Joshi | AI Engineer & Generative AI Developer">
+  <meta name="twitter:description" content="AI & ML Engineer specializing in Generative AI, RAG pipelines, Deep Learning and Data Analytics.">
+  <meta name="twitter:image" content="assets/images/profile-placeholder.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- ============ SCROLL PROGRESS BAR ============ -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- Skip link for accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="Prasad Joshi - Home">
+        <span class="logo-mark">PJ</span>
+        <span class="logo-text">Prasad Joshi<span class="logo-accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-resume-btn">
+        <i data-lucide="file-text" aria-hidden="true"></i>
+        <span>Resume</span>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileSidebar">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============ MOBILE SIDEBAR ============ -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="mobile-sidebar" id="mobileSidebar" aria-hidden="true">
+    <div class="sidebar-header">
+      <span class="logo-text">Prasad Joshi<span class="logo-accent">.</span></span>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close navigation menu">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <ul class="sidebar-links">
+      <li><a href="#home" class="sidebar-link" data-section="home">Home</a></li>
+      <li><a href="#about" class="sidebar-link" data-section="about">About</a></li>
+      <li><a href="#skills" class="sidebar-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects" class="sidebar-link" data-section="projects">Projects</a></li>
+      <li><a href="#experience" class="sidebar-link" data-section="experience">Experience</a></li>
+      <li><a href="#education" class="sidebar-link" data-section="education">Education</a></li>
+      <li><a href="#certificates" class="sidebar-link" data-section="certificates">Certificates</a></li>
+      <li><a href="#contact" class="sidebar-link" data-section="contact">Contact</a></li>
+    </ul>
+    <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary sidebar-resume-btn">
+      <i data-lucide="file-text" aria-hidden="true"></i>
+      <span>Download Resume</span>
+    </a>
+  </aside>
+
+  <main id="home">
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow-orb glow-orb-1"></div>
+        <div class="glow-orb glow-orb-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow reveal-up">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <!-- Available for AI/ML Internships &amp; Freelance Work -->
+             Open to AI Engineer, Data Scientist & GenAI Opportunities
+          </p>
+
+          <h1 class="hero-title reveal-up">
+            Hi, I'm <span class="text-gradient">Prasad Joshi</span>
+          </h1>
+
+          <h2 class="hero-role reveal-up">
+            <span class="role-text">AI Engineer</span>
+            <span class="role-divider" aria-hidden="true">•</span>
+            <span class="role-text">Data Scientist</span>
+            <span class="role-divider" aria-hidden="true">•</span>
+            <span class="role-text">Generative AI Developer</span>
+          </h2>
+
+          <p class="hero-description reveal-up">
+            I build intelligent systems that turn raw data and language models into real, working products —
+            from RAG pipelines and autonomous AI agents to deployed deep learning applications.
+            Based in Pune, open to opportunities anywhere.
+          </p>
+<div class="hero-actions reveal-up">
+  <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+    <i data-lucide="file-text" aria-hidden="true"></i>
+    <span>Resume</span>
+  </a>
+
+  <a href="https://github.com/Prasad-j1" target="_blank" rel="noopener" class="btn btn-secondary">
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
+    <span>GitHub</span>
+  </a>
+
+  <a href="https://www.linkedin.com/in/prasad-joshi-8496b12a6" target="_blank" rel="noopener" class="btn btn-secondary">
+    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+    <span>LinkedIn</span>
+  </a>
+
+  <a href="#projects" class="btn btn-ghost">
+    <span>View Projects</span>
+    <i data-lucide="arrow-down" aria-hidden="true"></i>
+  </a>
+</div>
+
+          <div class="hero-stats reveal-up" aria-label="Quick stats">
+            <div class="stat">
+              <span class="stat-number">6</span>
+              <span class="stat-label">Projects Shipped</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">Months Hands-on AI/ML</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Professional Certifications</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card float-animation">
+            <div class="profile-image-wrapper">
+              <img src="assets/images/profile-placeholder.png" alt="Prasad Joshi profile photo" class="profile-image" width="300" height="400">
+            </div>
+            <div class="profile-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <!-- <span>Available for Internships</span> -->
+              <!-- <span>Open to Data Scientist, Data Analytics & GenAI Opportunities</span> -->
+               <span>Prasad S. Joshi</span>
+            </div>
+          </div>
+          <div class="floating-chip chip-1">
+            <i data-lucide="brain-circuit" aria-hidden="true"></i>
+            <span>Generative AI</span>
+          </div>
+          <div class="floating-chip chip-2">
+            <i data-lucide="database" aria-hidden="true"></i>
+            <span>RAG Pipelines</span>
+          </div>
+          <div class="floating-chip chip-3">
+            <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+            <span>Data Analytics</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="scroll-indicator" id="scrollIndicator" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i data-lucide="chevron-down" aria-hidden="true"></i>
+      </button>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about" id="about" aria-label="About me">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Get to know me</p>
+          <h2 class="section-title decrypt-text" data-text="About Me">About Me</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">
+            The journey from curiosity about data to building production-grade AI systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal-up">
+            <!-- <p>
+              I'm a final-year Computer Science student and AI/ML engineer based in Pune, currently pursuing
+              my Master's while working hands-on with real-world machine learning and Generative AI systems.
+              My journey started with a fascination for how data could explain and predict human behavior,
+              and it evolved into building autonomous AI agents, RAG pipelines, and deployed deep learning models.
+            </p>
+            <p>
+              Over the last several months, I've worked across the full AI lifecycle — from data cleaning and
+              exploratory analysis to training deep learning models, building retrieval-augmented generation
+              systems, and shipping them as real, usable applications with Flask, FastAPI, and Docker.
+            </p>
+            <p>
+              I care about building AI that's explainable and reliable, not just accurate — which is why
+              tools like Grad-CAM, evidence citations, and confidence scoring show up across my projects.
+              When I'm not building, I'm exploring the next layer of the AI agent stack: LangGraph,
+              multi-agent systems, and the Model Context Protocol.
+            </p> -->
+            <p>
+            I'm an AI Engineer and Data Scientist based in Pune, India, currently pursuing my Master's in Computer Science after completing my Bachelor's in Computer Science. I enjoy building intelligent applications using Machine Learning, Generative AI, and Data Analytics to solve real-world problems.
+            </p>
+
+            <p>
+            Over the past several months, I've gained hands-on experience through an AI/ML internship and Data Analytics training, working across the complete AI lifecycle—from data preprocessing and exploratory analysis to training machine learning and deep learning models, building Retrieval-Augmented Generation (RAG) systems, and deploying production-ready applications using Flask, FastAPI, and Docker.
+            </p>
+
+            <p>
+            I'm passionate about building AI solutions that are not only accurate but also reliable and practical. My interests include Machine Learning, Generative AI, Large Language Models (LLMs), AI Agents, RAG, and modern AI deployment. I'm continuously learning emerging technologies such as LangGraph, Multi-Agent Systems, and the Model Context Protocol (MCP) to expand my expertise.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <div class="info-card reveal-up">
+              <div class="info-card-icon">
+                <i data-lucide="briefcase" aria-hidden="true"></i>
+              </div>
+              <h3>Experience</h3>
+              <p>6+ months hands-on across AI/ML internship and data analytics training</p>
+            </div>
+            <div class="info-card reveal-up">
+              <div class="info-card-icon">
+                <i data-lucide="graduation-cap" aria-hidden="true"></i>
+              </div>
+              <h3>Education</h3>
+              <p>Pursuing M.Sc. Computer Science (FY) — B.Sc. Computer Science, CGPA 9/10</p>
+            </div>
+            <div class="info-card reveal-up">
+              <div class="info-card-icon">
+                <i data-lucide="target" aria-hidden="true"></i>
+              </div>
+              <h3>Current Focus</h3>
+              <p>AI Agents, LangGraph, Advanced RAG &amp; multi-agent systems</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="skills" id="skills" aria-label="Technical skills">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">What I work with</p>
+          <h2 class="section-title decrypt-text" data-text="Skills">Skills</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">
+            A toolkit spanning classical machine learning, deep learning, and modern Generative AI systems.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category reveal-up">
+            <div class="skill-category-header">
+              <i data-lucide="code-2" aria-hidden="true"></i>
+              <h3>Programming</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Python</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Java</span>
+              <span class="chip">C++</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up">
+            <div class="skill-category-header">
+              <i data-lucide="line-chart" aria-hidden="true"></i>
+              <h3>Machine Learning</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Scikit-learn</span>
+              <span class="chip">Pandas</span>
+              <span class="chip">NumPy</span>
+              <span class="chip">Matplotlib</span>
+              <span class="chip">Regression &amp; Classification</span>
+              <span class="chip">Feature Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up">
+            <div class="skill-category-header">
+              <i data-lucide="sparkles" aria-hidden="true"></i>
+              <h3>Generative AI</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">LLMs</span>
+              <span class="chip">LangChain</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">RAG</span>
+              <span class="chip">Vector Databases</span>
+              <span class="chip">Agentic AI</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up">
+            <div class="skill-category-header">
+              <i data-lucide="brain" aria-hidden="true"></i>
+              <h3>Deep Learning</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">TensorFlow</span>
+              <span class="chip">Keras</span>
+              <span class="chip">CNN / ANN / DNN</span>
+              <span class="chip">Transfer Learning</span>
+              <span class="chip">PyTorch</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up">
+            <div class="skill-category-header">
+              <i data-lucide="rocket" aria-hidden="true"></i>
+              <h3>Deployment</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Flask</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up">
+            <div class="skill-category-header">
+              <i data-lucide="pie-chart" aria-hidden="true"></i>
+              <h3>Analytics</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Power BI</span>
+              <span class="chip">Excel</span>
+              <span class="chip">Tableau</span>
+              <span class="chip">DAX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section class="projects" id="projects" aria-label="Featured projects">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Selected work</p>
+          <h2 class="section-title decrypt-text" data-text="Featured Projects">Featured Projects</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">
+            Real-world AI solutions from idea to deployment.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal-up">
+            <div class="project-card-top">
+              <span class="project-badge"><i data-lucide="star" aria-hidden="true"></i> Featured Project</span>
+              <div class="project-links">
+                <a href="https://github.com/Prasad-j1/jobhunt-agent" target="_blank" rel="noopener" aria-label="AI Job Hunter Pro GitHub repository">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">AI Job Hunter Pro</h3>
+            <p class="project-tagline">Autonomous AI-powered job search agent that analyzes resumes, discovers real job opportunities, scores job matches, and generates personalized cover letters automatically.</p>
+
+            <div class="project-block">
+              <h4>Problem Solved</h4>
+              <p>Reduces the time and effort required for manual job hunting by automating resume analysis, internet-wide job search, AI-based job matching, cover letter generation, and application tracking in one intelligent platform.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Key Highlights</h4>
+              <ul class="highlight-list">
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Autonomous AI Agent (ReAct Pattern)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> AI Resume Parsing with Gemini 2.0 Flash</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Real-Time Internet Job Search (Tavily API)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> AI Job Match Scoring (0–100)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Personalized AI Cover Letter Generation</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Kanban Job Application Tracker</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Secure User Authentication &amp; Resume Management</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Persistent Search History &amp; Smart Suggestions</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Tech Stack</h4>
+              <div class="chip-group">
+                <span class="chip chip-sm">Python</span>
+                <span class="chip chip-sm">Flask</span>
+                <span class="chip chip-sm">LangChain</span>
+                <span class="chip chip-sm">Gemini 2.0 Flash</span>
+                <span class="chip chip-sm">Tavily API</span>
+                <span class="chip chip-sm">SQLAlchemy</span>
+                <span class="chip chip-sm">SQLite</span>
+                <span class="chip chip-sm">SpaCy</span>
+                <span class="chip chip-sm">pdfplumber</span>
+                <span class="chip chip-sm">HTML/CSS/JS</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/Prasad-j1/jobhunt-agent" target="_blank" rel="noopener" class="btn btn-secondary btn-sm project-cta">
+              <i data-lucide="github" aria-hidden="true"></i>
+              <span>View on GitHub</span>
+            </a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal-up">
+            <div class="project-card-top">
+              <span class="project-badge"><i data-lucide="star" aria-hidden="true"></i> Featured Project</span>
+              <div class="project-links">
+                <a href="https://github.com/Prasad-j1/AI-Based-Plant-Disease-Detection-using-DL" target="_blank" rel="noopener" aria-label="Plant Disease Detection GitHub repository">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">AI-Based Plant Disease Detection using Deep Learning</h3>
+            <p class="project-tagline">AI-powered plant disease detection web app built using Deep Learning, EfficientNetB0, Grad-CAM, and CLIP-based image validation for accurate, explainable predictions.</p>
+
+            <div class="project-block">
+              <h4>Problem Solved</h4>
+              <p>Detects plant diseases from leaf images in real time while improving prediction reliability through CLIP-based image validation and Grad-CAM explainability, making the system transparent and trustworthy.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Key Highlights</h4>
+              <ul class="highlight-list">
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Multi-Class Plant Disease Detection</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> EfficientNetB0 with Transfer Learning &amp; Fine-Tuning</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Grad-CAM for Explainable AI (XAI)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> CLIP-based Invalid Image Validation</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Real-Time Flask Web Application</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Confidence Score &amp; Disease Information</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> ~97% Validation Accuracy</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Tech Stack</h4>
+              <div class="chip-group">
+                <span class="chip chip-sm">Python</span>
+                <span class="chip chip-sm">TensorFlow</span>
+                <span class="chip chip-sm">Keras</span>
+                <span class="chip chip-sm">EfficientNetB0</span>
+                <span class="chip chip-sm">Flask</span>
+                <span class="chip chip-sm">OpenAI CLIP</span>
+                <span class="chip chip-sm">Grad-CAM</span>
+                <span class="chip chip-sm">HTML/CSS/JS</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/Prasad-j1/AI-Based-Plant-Disease-Detection-using-DL" target="_blank" rel="noopener" class="btn btn-secondary btn-sm project-cta">
+              <i data-lucide="github" aria-hidden="true"></i>
+              <span>View on GitHub</span>
+            </a>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal-up">
+            <div class="project-card-top">
+              <span class="project-badge"><i data-lucide="star" aria-hidden="true"></i> Featured Project</span>
+              <div class="project-links">
+                <span class="project-link-disabled" aria-label="GitHub repository coming soon" title="Repository link coming soon">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </span>
+              </div>
+            </div>
+            <h3 class="project-title">Policy Intelligence Chatbot</h3>
+            <p class="project-tagline">An enterprise-grade AI-powered policy assistant that answers organization policy questions and enables intelligent PDF document conversations using RAG.</p>
+
+            <div class="project-block">
+              <h4>Problem Solved</h4>
+              <p>Provides accurate, evidence-backed answers from company policy documents and uploaded PDFs while minimizing AI hallucinations through semantic retrieval and reranking.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Key Highlights</h4>
+              <ul class="highlight-list">
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Multi-Workspace Architecture (Policy Assistant + PDF Chat)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Retrieval-Augmented Generation (RAG) Pipeline</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Semantic Search with BGE Embeddings + FAISS</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Cross-Encoder Reranking for Improved Accuracy</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Streaming AI Responses (Server-Sent Events)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Dynamic LLM Provider Switching (Ollama / Gemini)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Evidence Citations with Source &amp; Page References</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Tech Stack</h4>
+              <div class="chip-group">
+                <span class="chip chip-sm">Python</span>
+                <span class="chip chip-sm">FastAPI</span>
+                <span class="chip chip-sm">FAISS</span>
+                <span class="chip chip-sm">BGE Embeddings</span>
+                <span class="chip chip-sm">Cross-Encoder</span>
+                <span class="chip chip-sm">LangChain</span>
+                <span class="chip chip-sm">Ollama</span>
+                <span class="chip chip-sm">Gemini API</span>
+                <span class="chip chip-sm">SQLite</span>
+              </div>
+            </div>
+
+            <span class="btn btn-secondary btn-sm project-cta btn-disabled" aria-disabled="true">
+              <i data-lucide="clock" aria-hidden="true"></i>
+              <span>Repository Coming Soon</span>
+            </span>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal-up">
+            <div class="project-card-top">
+              <span class="project-badge"><i data-lucide="star" aria-hidden="true"></i> Featured Project</span>
+              <div class="project-links">
+                <a href="https://github.com/Prasad-j1/CreditIQ" target="_blank" rel="noopener" aria-label="CreditIQ GitHub repository">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">CreditIQ</h3>
+            <p class="project-tagline">AI-powered credit default risk prediction using Machine Learning.</p>
+
+            <div class="project-block">
+              <h4>Problem Solved</h4>
+              <p>Predicts loan default risk before loan approval using an optimized machine learning pipeline, helping financial institutions identify high-risk applicants and support better lending decisions.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Key Highlights</h4>
+              <ul class="highlight-list metric-list">
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Recall: <strong>81.7%</strong> (captures most high-risk applicants)</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> ROC-AUC: <strong>0.760</strong></li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> F1-Score: <strong>61.3%</strong></li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Threshold Optimized: <strong>0.25</strong> for business performance</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Dockerized Deployment</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Tech Stack</h4>
+              <div class="chip-group">
+                <span class="chip chip-sm">Python</span>
+                <span class="chip chip-sm">Pandas</span>
+                <span class="chip chip-sm">NumPy</span>
+                <span class="chip chip-sm">Scikit-learn</span>
+                <span class="chip chip-sm">Flask</span>
+                <span class="chip chip-sm">Docker</span>
+                <span class="chip chip-sm">HTML/CSS/JS</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/Prasad-j1/CreditIQ" target="_blank" rel="noopener" class="btn btn-secondary btn-sm project-cta">
+              <i data-lucide="github" aria-hidden="true"></i>
+              <span>View on GitHub</span>
+            </a>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal-up">
+            <div class="project-card-top">
+              <span class="project-badge"><i data-lucide="star" aria-hidden="true"></i> Featured Project</span>
+              <div class="project-links">
+                <a href="https://github.com/Prasad-j1/Urban-Crime-Data-Analysis-" target="_blank" rel="noopener" aria-label="Urban Crime Dashboard GitHub repository">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Urban Crime &amp; Population Insights Dashboard</h3>
+            <p class="project-tagline">Interactive Power BI dashboard for analyzing urban crime patterns, population distribution, and regional crime trends through dynamic visualizations.</p>
+
+            <div class="project-block">
+              <h4>Problem Solved</h4>
+              <p>Transforms raw crime and population data into meaningful insights, enabling users to identify crime patterns, compare regional performance, and support data-driven decision-making.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Key Highlights</h4>
+              <ul class="highlight-list">
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Interactive Power BI Dashboard</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Crime Trend Analysis Across Cities &amp; States</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Population vs Crime Insights</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> KPI Cards for Quick Business Insights</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Interactive Filters &amp; Dynamic Visualizations</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Tech Stack</h4>
+              <div class="chip-group">
+                <span class="chip chip-sm">Power BI</span>
+                <span class="chip chip-sm">DAX</span>
+                <span class="chip chip-sm">Microsoft Excel</span>
+                <span class="chip chip-sm">Data Analytics</span>
+                <span class="chip chip-sm">Data Visualization</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/Prasad-j1/Urban-Crime-Data-Analysis-" target="_blank" rel="noopener" class="btn btn-secondary btn-sm project-cta">
+              <i data-lucide="github" aria-hidden="true"></i>
+              <span>View on GitHub</span>
+            </a>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal-up">
+            <div class="project-card-top">
+              <span class="project-badge"><i data-lucide="star" aria-hidden="true"></i> Featured Project</span>
+              <div class="project-links">
+                <a href="https://github.com/Prasad-j1/Retail-Sales-Intelligence-Dashboard" target="_blank" rel="noopener" aria-label="Retail Sales Dashboard GitHub repository">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Retail Sales Intelligence Dashboard</h3>
+            <p class="project-tagline">Interactive Business Intelligence dashboard for analyzing retail sales performance using Power BI.</p>
+
+            <div class="project-block">
+              <h4>Problem Solved</h4>
+              <p>Transforms raw retail transaction data into interactive business insights, enabling organizations to monitor sales performance, identify top-performing stores, and understand customer behavior.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Key Highlights</h4>
+              <ul class="highlight-list">
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Revenue Analysis Across Stores &amp; Locations</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Product Performance &amp; Demand Analysis</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Customer Payment Method Insights</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Dynamic KPIs &amp; Interactive Filters</li>
+                <li><i data-lucide="check-circle-2" aria-hidden="true"></i> Data Modeling &amp; DAX Calculations</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Tech Stack</h4>
+              <div class="chip-group">
+                <span class="chip chip-sm">Power BI</span>
+                <span class="chip chip-sm">Microsoft Excel</span>
+                <span class="chip chip-sm">DAX</span>
+                <span class="chip chip-sm">Data Modeling</span>
+                <span class="chip chip-sm">KPI Development</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/Prasad-j1/Retail-Sales-Intelligence-Dashboard" target="_blank" rel="noopener" class="btn btn-secondary btn-sm project-cta">
+              <i data-lucide="github" aria-hidden="true"></i>
+              <span>View on GitHub</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE SECTION ============ -->
+    <section class="experience" id="experience" aria-label="Work experience">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Where I've worked</p>
+          <h2 class="section-title decrypt-text" data-text="Experience">Experience</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">
+            Hands-on roles where I applied AI and analytics to real problems.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>AI &amp; ML Intern</h3>
+                  <p class="timeline-org">Vcity Soft Solutions Pvt. Ltd.</p>
+                </div>
+                <span class="timeline-duration">Sept 2025 – March 2026 · 6 Months · Hybrid</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Built end-to-end Machine Learning workflows including data preprocessing, feature engineering, and model development.</li>
+                <li>Worked with NLP and early Generative AI concepts including TF-IDF, Word2Vec, RAG, and vector databases.</li>
+                <li>Developed and deployed ML APIs using Flask and FastAPI with Docker-based containerization.</li>
+                <li>Assisted in deep learning model development using TensorFlow and Keras (ANN, CNN, DNN).</li>
+                <li>Collaborated on AI projects following modern software development practices.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>Data Analytics Trainee</h3>
+                  <p class="timeline-org">FutureSkills Prime (NASSCOM)</p>
+                </div>
+                <span class="timeline-duration">3 Months</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Performed data cleaning, analysis, and visualization using Python, SQL, Pandas, and NumPy.</li>
+                <li>Built interactive business dashboards using Power BI and Tableau for data-driven insights.</li>
+                <li>Applied DAX, KPI design, and data modeling techniques to create analytical reports.</li>
+                <li>Worked with Excel, SQL, and Business Intelligence concepts to solve real-world analytics problems.</li>
+                <li>Strengthened analytical thinking through hands-on data analysis projects.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section class="education" id="education" aria-label="Education">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Academic background</p>
+          <h2 class="section-title decrypt-text" data-text="Education">Education</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">Foundations built through consistent academic performance.</p>
+        </div>
+
+        <div class="education-grid">
+          <div class="education-card reveal-up">
+            <div class="education-icon">
+              <i data-lucide="graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div class="education-info">
+              <span class="education-status">In Progress</span>
+              <h3>M.Sc. Computer Science (FY)</h3>
+              <p class="education-college">Dr. D. Y. Patil College of Science &amp; Computer Science, Savitribai Phule Pune University</p>
+              <p class="education-duration">2026 – Present</p>
+            </div>
+          </div>
+
+          <div class="education-card reveal-up">
+            <div class="education-icon">
+              <i data-lucide="graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div class="education-info">
+              <span class="education-status status-complete">Completed</span>
+              <h3>B.Sc. Computer Science</h3>
+              <p class="education-college">Dr. D. Y. Patil College of Science &amp; Computer Science, Savitribai Phule Pune University</p>
+              <p class="education-duration">2023 – 2026</p>
+              <p class="education-cgpa">CGPA: <strong>9 / 10</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES SECTION ============ -->
+    <section class="certificates" id="certificates" aria-label="Certifications">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Verified learning</p>
+          <h2 class="section-title decrypt-text" data-text="Certificates">Certificates</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">Professional certifications validating hands-on expertise.</p>
+        </div>
+
+        <div class="certificates-grid">
+          <div class="certificate-card reveal-up">
+            <div class="certificate-icon">
+              <i data-lucide="award" aria-hidden="true"></i>
+            </div>
+            <h3>Data Analytics Professional Training</h3>
+            <p class="certificate-issuer">Issued by FutureSkills Prime (NASSCOM)</p>
+            <div class="chip-group">
+              <span class="chip chip-sm">Python</span>
+              <span class="chip chip-sm">SQL</span>
+              <span class="chip chip-sm">NumPy</span>
+              <span class="chip chip-sm">Pandas</span>
+              <span class="chip chip-sm">Power BI</span>
+              <span class="chip chip-sm">Tableau</span>
+            </div>
+            <span class="certificate-status">
+              <i data-lucide="check-circle-2" aria-hidden="true"></i>
+              Successfully Completed
+            </span>
+          </div>
+
+          <div class="certificate-card reveal-up">
+            <div class="certificate-icon">
+              <i data-lucide="award" aria-hidden="true"></i>
+            </div>
+            <h3>Generative AI Professional</h3>
+            <p class="certificate-issuer">Issued by FutureSkills Prime (NASSCOM)</p>
+            <div class="chip-group">
+              <span class="chip chip-sm">Python</span>
+              <span class="chip chip-sm">Machine Learning</span>
+              <span class="chip chip-sm">Deep Learning</span>
+              <span class="chip chip-sm">Generative AI</span>
+              <span class="chip chip-sm">Prompt Engineering</span>
+              <span class="chip chip-sm">LLMs</span>
+            </div>
+            <span class="certificate-status">
+              <i data-lucide="check-circle-2" aria-hidden="true"></i>
+              Successfully Completed
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CURRENTLY LEARNING SECTION ============ -->
+    <section class="currently-learning" aria-label="Currently learning">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Always growing</p>
+          <h2 class="section-title decrypt-text" data-text="Currently Learning">Currently Learning</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">Staying ahead of the curve on the next generation of AI systems.</p>
+        </div>
+
+        <div class="learning-chips reveal-up">
+          <span class="chip chip-learning"><i data-lucide="bot" aria-hidden="true"></i> AI Agents</span>
+          <span class="chip chip-learning"><i data-lucide="git-branch" aria-hidden="true"></i> LangGraph</span>
+          <span class="chip chip-learning"><i data-lucide="search-code" aria-hidden="true"></i> Advanced RAG</span>
+          <span class="chip chip-learning"><i data-lucide="plug-zap" aria-hidden="true"></i> MCP</span>
+          <span class="chip chip-learning"><i data-lucide="cloud" aria-hidden="true"></i> Cloud Deployment</span>
+          <span class="chip chip-learning"><i data-lucide="network" aria-hidden="true"></i> Multi-Agent Systems</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" id="contact" aria-label="Contact">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Let's build something</p>
+          <h2 class="section-title decrypt-text" data-text="Contact">Contact</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+          <p class="section-subtitle">
+            Have a role, project, or idea in mind? My inbox is always open.
+          </p>
+        </div>
+
+        <div class="contact-card reveal-up">
+          <div class="contact-links">
+            <a href="mailto:joshiprasad0709@gmail.com" class="contact-link">
+              <div class="contact-link-icon">
+                <i data-lucide="mail" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-value">joshiprasad0709@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/Prasad-j1" target="_blank" rel="noopener" class="contact-link">
+                  <div class="contact-link-icon">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <span class="contact-link-label">GitHub</span>
+                    <span class="contact-link-value">github.com/Prasad-j1</span>
+                  </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/prasad-joshi-8496b12a6" target="_blank" rel="noopener" class="contact-link">
+                  <div class="contact-link-icon">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <span class="contact-link-label">LinkedIn</span>
+                    <span class="contact-link-value">in/prasad-joshi-8496b12a6</span>
+                  </div>
+                </a>
+            <a href="resume.pdf" target="_blank" rel="noopener" class="contact-link">
+              <div class="contact-link-icon">
+                <i data-lucide="file-text" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="contact-link-label">Resume</span>
+                <span class="contact-link-value">Download PDF</span>
+              </div>
+            </a>
+          </div>
+
+          <a href="mailto:joshiprasad0709@gmail.com" class="btn btn-primary btn-lg contact-cta">
+            <i data-lucide="send" aria-hidden="true"></i>
+            <span>Let's Connect</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-container footer-container">
+  <p class="footer-text">
+    Designed &amp; Developed by <a href="mailto:joshiprasad0709@gmail.com" class="footer-link">Prasad Joshi</a>
+  </p>
+
+  <p class="footer-copyright">
+    &copy; <span id="currentYear">2026</span> Prasad Joshi. All rights reserved.
+  </p>
+
+  <div class="footer-socials">
+    <a href="https://github.com/Prasad-j1" target="_blank" rel="noopener" aria-label="GitHub">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/prasad-joshi-8496b12a6" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+    </a>
+
+    <a href="mailto:joshiprasad0709@gmail.com" aria-label="Email">
+      <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+    </a>
+  </div>
+</div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
