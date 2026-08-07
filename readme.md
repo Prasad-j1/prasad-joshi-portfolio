@@ -8,7 +8,7 @@ The portfolio highlights my projects, technical skills, internship experience, c
 
 ## 🌐 Live Demo
 
-> **Portfolio:** https://your-portfolio-link.vercel.app
+> **Portfolio:** https://prasad-joshi-portfolio.vercel.app/
 
 ---
 
